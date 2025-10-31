@@ -235,7 +235,7 @@ function App() {
           <div className="budget-cards">
             <div className="budget-card">
               <div className="budget-card-label">Monthly Budget</div>
-              <div className="budget-card-value">${budgetStatus.monthly_limit.toFixed(2)}</div>
+              <div className="budget-card-value">₹{budgetStatus.monthly_limit.toFixed(2)}</div>
             </div>
             
             <div className="budget-card">
