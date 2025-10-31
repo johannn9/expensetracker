@@ -246,7 +246,7 @@ function App() {
             <div className="budget-card">
               <div className="budget-card-label">Remaining</div>
               <div className={`budget-card-value ${budgetStatus.remaining < 0 ? 'expense-amount' : 'positive-amount'}`}>
-                ${budgetStatus.remaining.toFixed(2)}
+                ₹{budgetStatus.remaining.toFixed(2)}
               </div>
             </div>
           </div>
