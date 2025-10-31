@@ -519,7 +519,7 @@ function App() {
                   <div className="expense-category">
                     {categories.find(c => c.name === expense.category)?.icon} {expense.category}
                   </div>
-                  <div className="expense-amount">${expense.amount.toFixed(2)}</div>
+                  <div className="expense-amount">₹{expense.amount.toFixed(2)}</div>
                 </div>
                 
                 <div className="expense-description">{expense.description}</div>
