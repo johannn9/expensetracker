@@ -276,7 +276,7 @@ function App() {
           
           <form onSubmit={handleBudgetSubmit}>
             <div className="form-group">
-              <label>Monthly Limit ($)</label>
+              <label>Monthly Limit (₹)</label>
               <input
                 type="number"
                 step="0.01"
