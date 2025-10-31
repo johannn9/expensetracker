@@ -240,7 +240,7 @@ function App() {
             
             <div className="budget-card">
               <div className="budget-card-label">Total Spent</div>
-              <div className="budget-card-value expense-amount">${budgetStatus.total_spent.toFixed(2)}</div>
+              <div className="budget-card-value expense-amount">₹{budgetStatus.total_spent.toFixed(2)}</div>
             </div>
             
             <div className="budget-card">
